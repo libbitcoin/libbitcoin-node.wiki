@@ -17,7 +17,7 @@ Validate the integrity of the download by calculating a SHA-256 hash of the file
 
 ```
 -----BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA1
+Hash: SHA256
 
 # Bitcoin Node v3.0.0
 
@@ -33,13 +33,13 @@ $ bx base16-encode < bn-windows-x64.exe | bx sha256
 -----BEGIN PGP SIGNATURE-----
 Version: GnuPG v2.0.22 (GNU/Linux)
 
-iQEcBAEBAgAGBQJYwQKIAAoJEDzYwH8LXOFO1lsH/3x3hKZ4G7/jceBPnt8vQ/Ve
-wkWYcRjTC+dlWqfHOuhUM+rxae0ZIgZg578EWlx46oH68XPNGfbwjQy4hX+Xz6XI
-An/5nbyVCTRc0cYPHj49vtGGC3w0/4Eg20VghzoHhFZxUankESMiiRK5ZpyjDJMd
-/xbzqR5Y0KauLB39ubR+Sn8ftiDXpHMJ+ezrYTT6X9tKvlcBYRjmqY9TdyjUK4gP
-yYHpXc5fvASIFUclOBBYhdotX5Z0NhUKfYnITABNu3v8IFp+dFaNh+pccdGUcGiz
-Qu3fOhMBQzOp84EztxvZSwTxaCpnG+KIHfSjzk7WhKeNsF4TFwtzsxzo7rKV3Kk=
-=AzmO
+iQEcBAEBCAAGBQJYwRb7AAoJEDzYwH8LXOFOLCMH/iIRTIWcn1ffQh3INVnBaA6K
+6f19xudwRWLHKhdYNWWFtY5ECPvmzi0WN0tpgxlLXZbK9j8GLyQ/XWN2shoQQ5Bs
+kj4cc2T0BkqSjXtsdPiiR9Fmfl7x1tyJljunaZNZGVTsXMfPlsEfaJxUQIhfugzU
+54WN97aMygt6hA4mlzQIO+u0Zwuh+y9bguzSzZEPNPQl/2Dffb6WFwQyhF4DZqlw
+3FE7m1XsvVhAyUK5pFYoQLBo759Uu0sVsDC9hAXZKRqTEx25WnLT4tgAkLO62H5c
+hJ/KiI18CgwaSFpjHBGOBNyzChs74hA3qAWakdLYN6RZJWVXrXsC/QarnnbFOj4=
+=uSaz
 -----END PGP SIGNATURE-----
 ```
 
