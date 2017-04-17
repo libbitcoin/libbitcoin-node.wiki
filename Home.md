@@ -2,7 +2,7 @@
 
 ### About Bitcoin Node
 
-Bitcoin Nodeis a Bitcoin full node. It is identical to [Bitcoin Server](https://github.com/libbitcoin/libbitcoin-server) apart from the lack of address indexing and a client-server API. Node [configuration](https://github.com/libbitcoin/libbitcoin-server/wiki/Configuration-Settings) is identical with the exception that there is no `[server]` section.
+Bitcoin Node is a Bitcoin full node. It is identical to [Bitcoin Server](https://github.com/libbitcoin/libbitcoin-server) apart from the lack of address indexing and a client-server API. BN [configuration](https://github.com/libbitcoin/libbitcoin-server/wiki/Configuration-Settings) is identical to BS with the exception that there is no `[server]` section.
 
 **Example**
 ```sh
