@@ -16,7 +16,31 @@ Each download is a single executable file.
 Validate the integrity of the download by calculating a SHA-256 hash of the file and comparing the result to that in the signed message below. If you do not have a previously verified version of [BX](https://github.com/libbitcoin/libbitcoin-explorer/wiki) you can use any local or online [hash computer](http://onlinemd5.com) to calculate the hash values.
 
 ```
-TODO
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+# Bitcoin Node v3.1.0
+
+$ bx base16-encode < bn-linux-x64 | bx sha256
+f0578544bf14b6c2d45c499a3b7fc843c9737dcb91a88b8e5cfa4a7907606226
+
+$ bx base16-encode < bn-osx-x64 | bx sha256
+178f6407ead7c4e224c65282d23b8328b908239b0b97d49fbe2bc3f31144eb2d
+
+$ bx base16-encode < bn-windows-x64.exe | bx sha256
+89d29ed152b066727bdaf24e958bd2be4d9d57b577c528ba7cacea4a7af7ec40
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.22 (GNU/Linux)
+
+iQEcBAEBCAAGBQJY+GafAAoJEDzYwH8LXOFOsKkH+QFStfLhcMb7dF2QBnMyW7yx
+UGVPMc7lI9ew/NmSCmcFuL+7UPdfQ4mBPBe1aF25iIERAFb7UaQ1LXZ+TrO+UYjt
+eml8I0rPyeBykxc/uxvFv9efn4ItoqcepkL656lSTw3Gg/4ShzpQNw9MziAG1oAb
+kouaNO17f0WPk9gWLbRMHmNicH9riiTycrAGTaZJnhDFOCDpkPoAxPFOiCE+3pqR
+7nX+sMbYdm0mHyk+9unGkJaYcOAUIH4H0Df3x5b8zHlpok/KhWWr5J9A8+D6fTfs
+6mRiiL+YWVH54z9/KBidbT/96VpPJ0I6iRzPpgqqsWDUDTLKN/6neqZd+/1v5qI=
+=lYs5
+-----END PGP SIGNATURE-----
 ```
 
 ### Origin Validation
