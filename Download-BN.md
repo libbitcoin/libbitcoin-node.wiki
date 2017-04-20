@@ -8,9 +8,9 @@ Each download is a single executable file.
 
 | OS | File | Bytes |
 |----|------|-------|
-|![linux](https://github.com/libbitcoin/libbitcoin-server/wiki/linux.png) | [`bn-linux-x64`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.1.0/bn-linux-x64) | `3,616,136` |
-|![osx](https://github.com/libbitcoin/libbitcoin-server/wiki/osx.png) | [`bn-osx-x64`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.1.0/bn-osx-x64) | `4,928,472` |
-|![windows](https://github.com/libbitcoin/libbitcoin-server/wiki/windows.png) | [`bn-windows-x64.exe`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.1.0/bn-windows-x64.exe) | `4,504,576` |
+|![linux](https://github.com/libbitcoin/libbitcoin-node/wiki/linux.png) | [`bn-linux-x64`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.1.0/bn-linux-x64) | `3,616,136` |
+|![osx](https://github.com/libbitcoin/libbitcoin-server/wiki/osx.png) | [`bn-osx-x64`](https://github.com/libbitcoin/libbitcoin-node/node/download/v3.1.0/bn-osx-x64) | `4,928,472` |
+|![windows](https://github.com/libbitcoin/libbitcoin-node/wiki/windows.png) | [`bn-windows-x64.exe`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.1.0/bn-windows-x64.exe) | `4,504,576` |
 
 ### Integrity Validation
 Validate the integrity of the download by calculating a SHA-256 hash of the file and comparing the result to that in the signed message below. If you do not have a previously verified version of [BX](https://github.com/libbitcoin/libbitcoin-explorer/wiki) you can use any local or online [hash computer](http://onlinemd5.com) to calculate the hash values.
