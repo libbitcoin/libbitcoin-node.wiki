@@ -1,4 +1,4 @@
-# Version 3.0.0
+# Version 3.1.0
 
 ### WARNING
 These binaries are provided for your convenience. We cannot and do not guarantee that they will not lose your money or compromise your privacy. You are free to inspect the source code and build it yourself. **By downloading a binary copy of BN you accept all responsibility for its use and behavior.**
@@ -8,39 +8,15 @@ Each download is a single executable file.
 
 | OS | File | Bytes |
 |----|------|-------|
-|![linux](https://github.com/libbitcoin/libbitcoin-server/wiki/linux.png) | [`bn-linux-x64`](https://github.com/libbitcoin/libbitcoin-server/releases/download/v3.0.0/bn-linux-x64) | `3,591,560` |
-|![osx](https://github.com/libbitcoin/libbitcoin-server/wiki/osx.png) | [`bn-osx-x64`](https://github.com/libbitcoin/libbitcoin-server/releases/download/v3.0.0/bn-osx-x64) | `4,900,620` |
-|![windows](https://github.com/libbitcoin/libbitcoin-server/wiki/windows.png) | [`bn-windows-x64.exe`](https://github.com/libbitcoin/libbitcoin-server/releases/download/v3.0.0/bn-windows-x64.exe) | `4,483,072` |
+|![linux](https://github.com/libbitcoin/libbitcoin-server/wiki/linux.png) | [`bn-linux-x64`](https://github.com/libbitcoin/libbitcoin-server/releases/download/v3.1.0/bn-linux-x64) | `3,616,136` |
+|![osx](https://github.com/libbitcoin/libbitcoin-server/wiki/osx.png) | [`bn-osx-x64`](https://github.com/libbitcoin/libbitcoin-server/releases/download/v3.1.0/bn-osx-x64) | `4,928,472` |
+|![windows](https://github.com/libbitcoin/libbitcoin-server/wiki/windows.png) | [`bn-windows-x64.exe`](https://github.com/libbitcoin/libbitcoin-server/releases/download/v3.1.0/bn-windows-x64.exe) | `4,504,576` |
 
 ### Integrity Validation
 Validate the integrity of the download by calculating a SHA-256 hash of the file and comparing the result to that in the signed message below. If you do not have a previously verified version of [BX](https://github.com/libbitcoin/libbitcoin-explorer/wiki) you can use any local or online [hash computer](http://onlinemd5.com) to calculate the hash values.
 
 ```
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA256
-
-# Bitcoin Node v3.0.0
-
-$ bx base16-encode < bn-linux-x64 | bx sha256
-0e8ceca0113c955d3e88c2f5797b09a0ac889fdc5fb493d87551733044e33212
-
-$ bx base16-encode < bn-osx-x64 | bx sha256
-9a8e022f9009c3baa4d253cc9a977faee0abb87ccc218c791f697bdc9af6638d
-
-$ bx base16-encode < bn-windows-x64.exe | bx sha256
-79f08a7f152651d10ebbba556656d2a5d7bd649ee13b575205a695c3001a9a78
-
------BEGIN PGP SIGNATURE-----
-Version: GnuPG v2.0.22 (GNU/Linux)
-
-iQEcBAEBCAAGBQJYwRb7AAoJEDzYwH8LXOFOLCMH/iIRTIWcn1ffQh3INVnBaA6K
-6f19xudwRWLHKhdYNWWFtY5ECPvmzi0WN0tpgxlLXZbK9j8GLyQ/XWN2shoQQ5Bs
-kj4cc2T0BkqSjXtsdPiiR9Fmfl7x1tyJljunaZNZGVTsXMfPlsEfaJxUQIhfugzU
-54WN97aMygt6hA4mlzQIO+u0Zwuh+y9bguzSzZEPNPQl/2Dffb6WFwQyhF4DZqlw
-3FE7m1XsvVhAyUK5pFYoQLBo759Uu0sVsDC9hAXZKRqTEx25WnLT4tgAkLO62H5c
-hJ/KiI18CgwaSFpjHBGOBNyzChs74hA3qAWakdLYN6RZJWVXrXsC/QarnnbFOj4=
-=uSaz
------END PGP SIGNATURE-----
+TODO
 ```
 
 ### Origin Validation
