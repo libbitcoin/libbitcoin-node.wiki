@@ -9,7 +9,7 @@ Each download is a single executable file.
 | OS | File | Bytes |
 |----|------|-------|
 |![linux](https://github.com/libbitcoin/libbitcoin-node/wiki/linux.png) | [`bn-linux-x64`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.2.0/bn-linux-x64) | `3,612,040` |
-|![osx](https://github.com/libbitcoin/libbitcoin-server/wiki/osx.png) | [`bn-osx-x64`](https://github.com/libbitcoin/libbitcoin-node/node/download/v3.2.0/bn-osx-x64) | `4,933,672` |
+|![osx](https://github.com/libbitcoin/libbitcoin-node/wiki/osx.png) | [`bn-osx-x64`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.2.0/bn-osx-x64) | `4,933,672` |
 |![windows](https://github.com/libbitcoin/libbitcoin-node/wiki/windows.png) | [`bn-windows-x64.exe`](https://github.com/libbitcoin/libbitcoin-node/releases/download/v3.2.0/bn-windows-x64.exe) | `4,485,120` |
 
 ### Integrity Validation
